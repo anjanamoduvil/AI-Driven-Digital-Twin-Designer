@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #05060c;
+  --panel: #0f111a;
+  --panel-alt: #121627;
+  --text: #e8ecff;
+  --muted: #9aa2c8;
+  --accent: #7bd1ff;
+  --accent-2: #9af28f;
+  --danger: #ff6b6b;
+  --border: #1d2236;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(123, 209, 255, 0.08), transparent 30%),
+    radial-gradient(circle at 80% 0%, rgba(154, 242, 143, 0.08), transparent 30%),
+    var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
