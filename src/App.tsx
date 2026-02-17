@@ -4,6 +4,12 @@ import { OrbitControls } from '@react-three/drei';
 import PromptPanel from './components/PromptPanel';
 import GraphPanel from './components/GraphPanel';
 import ValidationPanel from './components/ValidationPanel';
+import TemplatePanel from './components/TemplatePanel';
+import NodeDetailsPanel from './components/NodeDetailsPanel';
+import MetricsPanel from './components/MetricsPanel';
+import ViewPanel from './components/ViewPanel';
+import ExportPanel from './components/ExportPanel';
+import HudOverlay from './components/HudOverlay';
 import Scene3D from './components/Scene3D';
 import useGraphStore from './state/useGraphStore';
 import { parseNarrative } from './utils/nlParser';
@@ -30,7 +36,12 @@ function App() {
       <main className="app-main">
         <section className="left-pane">
           <PromptPanel />
+          <TemplatePanel />
+          <MetricsPanel />
           <ValidationPanel />
+          <ViewPanel />
+          <NodeDetailsPanel />
+          <ExportPanel />
           <GraphPanel />
         </section>
         <section className="right-pane">
@@ -39,8 +50,9 @@ function App() {
             <ambientLight intensity={0.7} />
             <directionalLight position={[5, 10, 2]} intensity={0.9} />
             <Scene3D />
-            <OrbitControls enableDamping />
+            <OrbitControls enableDamping makeDefault />
           </Canvas>
+          <HudOverlay />
         </section>
       </main>
     </div>

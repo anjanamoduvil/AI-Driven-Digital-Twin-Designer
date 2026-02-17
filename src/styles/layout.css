@@ -48,6 +48,7 @@
   border-radius: 14px;
   overflow: hidden;
   min-height: 540px;
+  position: relative;
 }
 
 .panel {

@@ -23,6 +23,18 @@ export interface GraphState {
   narrative: string;
 }
 
+export interface NodeMetric {
+  throughput: number; // msgs/sec
+  latencyMs: number;
+  status: 'ok' | 'warn' | 'error';
+}
+
+export interface LinkMetric {
+  throughput: number; // msgs/sec
+  latencyMs: number;
+  status: 'ok' | 'warn' | 'error';
+}
+
 export interface ValidationResult {
   errors: string[];
   warnings: string[];
