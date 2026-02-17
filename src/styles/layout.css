@@ -105,6 +105,13 @@
   border: 1px solid var(--border);
 }
 
+.button.tertiary {
+  background: transparent;
+  color: var(--text);
+  border: 1px dashed var(--border);
+  padding: 8px 10px;
+}
+
 .button:hover {
   transform: translateY(-1px);
   box-shadow: 0 8px 20px rgba(123, 209, 255, 0.25);
@@ -157,6 +164,73 @@
   gap: 14px;
   font-size: 13px;
   color: var(--muted);
+}
+
+.chat-window {
+  margin: 10px 0;
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.chat-bubble {
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.4;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.chat-bubble.assistant {
+  border-color: rgba(123, 209, 255, 0.35);
+  background: rgba(123, 209, 255, 0.08);
+}
+
+.chat-bubble.user {
+  align-self: flex-end;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.suggestions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.suggestion-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--panel-alt);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.suggestion-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.suggestion-body {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.suggestion-narrative {
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 6px;
 }
 
 @media (max-width: 1024px) {
